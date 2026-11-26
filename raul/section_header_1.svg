@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="112mm"
+   height="24mm"
+   viewBox="0 0 560 120"
+   version="1.1"
+   id="section-header-doc"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+  <defs id="sh-defs">
+    <!-- Soft shadow: plain Gaussian blur on an offset copy (feDropShadow is broken in Inkscape 1.4) -->
+    <filter id="sh-shadow-blur" inkscape:label="Header shadow blur" inkscape:auto-region="false"
+            x="-0.15" y="-0.4" width="1.3" height="1.8" style="color-interpolation-filters:sRGB">
+      <feGaussianBlur id="sh-shadow-blur-fe" stdDeviation="4" />
+    </filter>
+    <linearGradient id="sh-circle-fill" inkscape:label="Badge fill" x1="0" y1="0" x2="0" y2="1">
+      <stop id="sh-circle-fill-top" offset="0" style="stop-color:#ffffff" />
+      <stop id="sh-circle-fill-bottom" offset="1" style="stop-color:#e8edf8" />
+    </linearGradient>
+  </defs>
+  <g id="section-header-1" inkscape:label="Section header 1">
+    <g id="sh1-shadows" inkscape:label="Shadows" style="fill:#1a1d2e;opacity:0.35;filter:url(#sh-shadow-blur)">
+      <rect id="sh1-label-shadow" x="106" y="25" width="430" height="78" />
+      <circle id="sh1-badge-shadow" cx="61" cy="61" r="48" />
+    </g>
+    <g id="sh1-label" inkscape:label="Label">
+      <rect id="sh1-label-box" x="100" y="18" width="430" height="78"
+            style="fill:#ffffff;stroke:#3f5fc0;stroke-width:2" />
+      <text id="sh1-title" x="124" y="72" xml:space="preserve"
+            style="font-family:'DejaVu Sans';font-size:40px;fill:#111111">Encoding Demos</text>
+    </g>
+    <g id="sh1-badge" inkscape:label="Number badge">
+      <circle id="sh1-badge-circle" cx="58" cy="57" r="48"
+              style="fill:url(#sh-circle-fill);stroke:#3f5fc0;stroke-width:2.5" />
+      <text id="sh1-number" x="58" y="92" xml:space="preserve"
+            style="font-family:'DejaVu Sans';font-size:96px;text-anchor:middle;fill:#0b1660">1</text>
+    </g>
+  </g>
+</svg>
